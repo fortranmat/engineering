@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Standards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="header-logo">⚙️</span>
+      <div class="header-text">
+        <h1>Engineering Standards</h1>
+        <p>A curated reference for industry engineering standards</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="active">All Standards</a>
+      <a href="standards/iso.html">ISO</a>
+      <a href="standards/ieee.html">IEEE</a>
+      <a href="standards/ansi.html">ANSI</a>
+      <a href="standards/astm.html">ASTM</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h2>Engineering Standards Reference</h2>
+      <p>Browse and search internationally recognised engineering standards across mechanical, electrical, software, civil, and materials disciplines.</p>
+    </section>
+
+    <div class="filter-bar">
+      <input type="search" id="searchInput" placeholder="Search standards by name, number, or keyword…" aria-label="Search standards" />
+      <select id="categoryFilter" aria-label="Filter by category">
+        <option value="">All Categories</option>
+        <option value="mechanical">Mechanical</option>
+        <option value="electrical">Electrical</option>
+        <option value="software">Software</option>
+        <option value="civil">Civil</option>
+        <option value="materials">Materials</option>
+        <option value="safety">Safety</option>
+        <option value="quality">Quality</option>
+      </select>
+      <select id="orgFilter" aria-label="Filter by organisation">
+        <option value="">All Organisations</option>
+        <option value="iso">ISO</option>
+        <option value="ieee">IEEE</option>
+        <option value="ansi">ANSI</option>
+        <option value="astm">ASTM</option>
+        <option value="iec">IEC</option>
+        <option value="asme">ASME</option>
+        <option value="din">DIN</option>
+      </select>
+    </div>
+
+    <h2 class="section-heading">
+      Standards <span class="standards-count" id="resultsCount"></span>
+    </h2>
+
+    <div class="standards-grid" id="standardsGrid">
+
+      <!-- ISO Standards -->
+      <a class="standard-card" href="standards/iso9001.html" data-org="iso" data-category="quality">
+        <div class="card-header">
+          <span class="card-id">ISO 9001:2015</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Quality Management Systems — Requirements</div>
+        <div class="card-description">Specifies requirements for a quality management system to consistently provide products and services that meet customer and regulatory requirements.</div>
+        <div class="card-tags">
+          <span class="tag">ISO</span>
+          <span class="tag">Quality</span>
+          <span class="tag">Management</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/iso14001.html" data-org="iso" data-category="safety">
+        <div class="card-header">
+          <span class="card-id">ISO 14001:2015</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Environmental Management Systems — Requirements</div>
+        <div class="card-description">Provides a framework for organisations to protect the environment, respond to changing environmental conditions, and address compliance obligations.</div>
+        <div class="card-tags">
+          <span class="tag">ISO</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Environment</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/iso45001.html" data-org="iso" data-category="safety">
+        <div class="card-header">
+          <span class="card-id">ISO 45001:2018</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Occupational Health and Safety Management Systems</div>
+        <div class="card-description">Specifies requirements for an occupational health and safety management system to prevent work-related injury and ill health.</div>
+        <div class="card-tags">
+          <span class="tag">ISO</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Health</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/iso31000.html" data-org="iso" data-category="quality">
+        <div class="card-header">
+          <span class="card-id">ISO 31000:2018</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Risk Management — Guidelines</div>
+        <div class="card-description">Provides principles and guidelines for risk management applicable across any organisation regardless of its type, size, or sector.</div>
+        <div class="card-tags">
+          <span class="tag">ISO</span>
+          <span class="tag">Quality</span>
+          <span class="tag">Risk</span>
+        </div>
+      </a>
+
+      <!-- IEEE Standards -->
+      <a class="standard-card" href="standards/ieee830.html" data-org="ieee" data-category="software">
+        <div class="card-header">
+          <span class="card-id">IEEE 830-1998</span>
+          <span class="card-status status-superseded">Superseded</span>
+        </div>
+        <div class="card-title">Recommended Practice for Software Requirements Specifications</div>
+        <div class="card-description">Describes the content and qualities of a good software requirements specification and presents several sample SRS outlines.</div>
+        <div class="card-tags">
+          <span class="tag">IEEE</span>
+          <span class="tag">Software</span>
+          <span class="tag">Requirements</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/ieee1547.html" data-org="ieee" data-category="electrical">
+        <div class="card-header">
+          <span class="card-id">IEEE 1547-2018</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Standard for Interconnection and Interoperability of Distributed Energy Resources</div>
+        <div class="card-description">Establishes criteria and requirements for interconnection of distributed energy resources with electric power systems.</div>
+        <div class="card-tags">
+          <span class="tag">IEEE</span>
+          <span class="tag">Electrical</span>
+          <span class="tag">Energy</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/ieee12207.html" data-org="ieee" data-category="software">
+        <div class="card-header">
+          <span class="card-id">IEEE 12207-2017</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Systems and Software Engineering — Software Life Cycle Processes</div>
+        <div class="card-description">Establishes a common framework for software life cycle processes, with well-defined terminology, to be referenced by the software industry.</div>
+        <div class="card-tags">
+          <span class="tag">IEEE</span>
+          <span class="tag">Software</span>
+          <span class="tag">Lifecycle</span>
+        </div>
+      </a>
+
+      <!-- ANSI Standards -->
+      <a class="standard-card" href="standards/ansiasme.html" data-org="ansi" data-category="mechanical">
+        <div class="card-header">
+          <span class="card-id">ANSI/ASME B31.1</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Power Piping — Design and Construction Requirements</div>
+        <div class="card-description">Covers rules for power and auxiliary service piping systems for electric generation stations, industrial and institutional plants, and heating plants.</div>
+        <div class="card-tags">
+          <span class="tag">ANSI</span>
+          <span class="tag">ASME</span>
+          <span class="tag">Mechanical</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/ansiieee.html" data-org="ansi" data-category="electrical">
+        <div class="card-header">
+          <span class="card-id">ANSI C63.4-2014</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Methods of Measurement of Radio-Noise Emissions</div>
+        <div class="card-description">Specifies methods of measurement of radio-noise emissions from low-voltage electrical and electronic equipment in the range of 9 kHz to 40 GHz.</div>
+        <div class="card-tags">
+          <span class="tag">ANSI</span>
+          <span class="tag">Electrical</span>
+          <span class="tag">EMC</span>
+        </div>
+      </a>
+
+      <!-- ASTM Standards -->
+      <a class="standard-card" href="standards/astme8.html" data-org="astm" data-category="materials">
+        <div class="card-header">
+          <span class="card-id">ASTM E8/E8M-22</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Standard Test Methods for Tension Testing of Metallic Materials</div>
+        <div class="card-description">Covers procedures and definitions for the tensile testing of metallic materials in any form at room temperature, including yield strength, elongation and reduction of area.</div>
+        <div class="card-tags">
+          <span class="tag">ASTM</span>
+          <span class="tag">Materials</span>
+          <span class="tag">Testing</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/astmc150.html" data-org="astm" data-category="civil">
+        <div class="card-header">
+          <span class="card-id">ASTM C150/C150M-22</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Standard Specification for Portland Cement</div>
+        <div class="card-description">Covers eight types of Portland cement for use in concrete and mortar construction. Specifies chemical and physical requirements for each type.</div>
+        <div class="card-tags">
+          <span class="tag">ASTM</span>
+          <span class="tag">Civil</span>
+          <span class="tag">Materials</span>
+        </div>
+      </a>
+
+      <!-- IEC Standards -->
+      <a class="standard-card" href="standards/iec61508.html" data-org="iec" data-category="electrical">
+        <div class="card-header">
+          <span class="card-id">IEC 61508:2010</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Functional Safety of E/E/PE Safety-Related Systems</div>
+        <div class="card-description">Establishes a risk-based approach to the safety lifecycle for electrical, electronic, and programmable electronic safety-related systems.</div>
+        <div class="card-tags">
+          <span class="tag">IEC</span>
+          <span class="tag">Electrical</span>
+          <span class="tag">Safety</span>
+        </div>
+      </a>
+
+      <a class="standard-card" href="standards/iec62443.html" data-org="iec" data-category="software">
+        <div class="card-header">
+          <span class="card-id">IEC 62443</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Industrial Automation and Control Systems Security</div>
+        <div class="card-description">A series of standards addressing cybersecurity for operational technology and industrial control systems (ICS/OT).</div>
+        <div class="card-tags">
+          <span class="tag">IEC</span>
+          <span class="tag">Software</span>
+          <span class="tag">Cybersecurity</span>
+        </div>
+      </a>
+
+      <!-- ASME Standards -->
+      <a class="standard-card" href="standards/asmeviii.html" data-org="asme" data-category="mechanical">
+        <div class="card-header">
+          <span class="card-id">ASME BPVC Section VIII</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Boiler and Pressure Vessel Code — Pressure Vessels</div>
+        <div class="card-description">Provides requirements for the design, fabrication, inspection, testing, and certification of pressure vessels operating at pressures exceeding 15 psig.</div>
+        <div class="card-tags">
+          <span class="tag">ASME</span>
+          <span class="tag">Mechanical</span>
+          <span class="tag">Pressure</span>
+        </div>
+      </a>
+
+      <!-- DIN Standards -->
+      <a class="standard-card" href="standards/din931.html" data-org="din" data-category="mechanical">
+        <div class="card-header">
+          <span class="card-id">DIN 931</span>
+          <span class="card-status status-active">Active</span>
+        </div>
+        <div class="card-title">Hexagon Head Bolts — Product Grades A and B</div>
+        <div class="card-description">Specifies dimensional requirements for hexagon head bolts with coarse pitch thread, including shank, thread, and head dimensions.</div>
+        <div class="card-tags">
+          <span class="tag">DIN</span>
+          <span class="tag">Mechanical</span>
+          <span class="tag">Fasteners</span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Engineering Standards Reference &mdash; For informational use only.
+      Always consult official issuing bodies for the latest versions.
+      <a href="https://github.com/fortranmat/engineering" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const categoryFilter = document.getElementById('categoryFilter');
+    const orgFilter = document.getElementById('orgFilter');
+    const grid = document.getElementById('standardsGrid');
+    const resultsCount = document.getElementById('resultsCount');
+
+    function filterCards() {
+      const query = searchInput.value.toLowerCase();
+      const category = categoryFilter.value.toLowerCase();
+      const org = orgFilter.value.toLowerCase();
+
+      const cards = grid.querySelectorAll('.standard-card');
+      let visible = 0;
+
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const cardOrg = card.dataset.org || '';
+        const cardCategory = card.dataset.category || '';
+
+        const matchesQuery = !query || text.includes(query);
+        const matchesCategory = !category || cardCategory === category;
+        const matchesOrg = !org || cardOrg === org;
+
+        if (matchesQuery && matchesCategory && matchesOrg) {
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      // Remove any existing no-results message
+      const existing = grid.querySelector('.no-results');
+      if (existing) existing.remove();
+
+      if (visible === 0) {
+        const msg = document.createElement('p');
+        msg.className = 'no-results';
+        msg.textContent = 'No standards match your search.';
+        grid.appendChild(msg);
+      }
+
+      resultsCount.textContent = '(' + visible + ')';
+    }
+
+    // Initialise count
+    filterCards();
+
+    searchInput.addEventListener('input', filterCards);
+    categoryFilter.addEventListener('change', filterCards);
+    orgFilter.addEventListener('change', filterCards);
+  </script>
+
+</body>
+</html>
